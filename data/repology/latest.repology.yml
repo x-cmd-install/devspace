@@ -1,3 +1,12 @@
+- repo: wakemeops
+  subrepo: devops
+  binname: devspace
+  visiblename: devspace
+  version: 6.3.13
+  origversion: 6.3.13-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: aur
   srcname: devspace-bin
   binname: devspace-bin
@@ -79,6 +88,17 @@
     - darkgenius1@protonmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: devspace
+  visiblename: devspace
+  version: 6.3.21
+  origversion: null
+  status: newest
+  summary: Open-source developer tool for Kubernetes that lets you develop and deploy cloud-native software faster
+  maintainers:
+    - darkgenius1@protonmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: devspace
   visiblename: devspace
@@ -150,15 +170,6 @@
   visiblename: devspace
   version: 6.3.14
   origversion: 6.3.14-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: devspace
-  visiblename: devspace
-  version: 6.3.13
-  origversion: 6.3.13-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
